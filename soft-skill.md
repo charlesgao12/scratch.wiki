@@ -88,10 +88,48 @@ Project Oxygen，是谷歌的一个内部研究项目，通过对公司自1998�
 
 　　我不清楚文科生的时代是否真地即将到来，但我想：什么时候，文科生不是因为理科学不好只能学文科，理科生不是因为文科不好就业只能学理科，而是因为天赋、因为理想、因为兴趣去选择专业，那么也许才是所有人最好的时代吧。
 
-　　相关阅读
+　In a 2014 speech to graduates of the Stanford Online High School in California, Stephen Wolfram, the creator of Mathematica software app and the CEO of Wolfram Research, said that “people who go furthest are not the ones with the best technical skills, but the ones who have the best strategy for figuring out what to do.” Developers sometimes forget that software development is a team sport, and that soft skills do count. John Z. Sonmez promotes the same idea in his book Soft Skills: The software developer’s life manual; the author claims that “for most software developers, coding is the fun part” and explains why soft skills should not be ignored.
 
-　　人工智能时代孩子该有的能力，80后科幻作家郝景芳谈了这5点
 
-　　人工智能时代，场景+情境+角色式的新教育才是未来
+Oxford Dictionary describes soft skills as:
+Personal attributes that enable someone to interact effectively and harmoniously with other people.
 
-　　科学启蒙≠提前学好数理化，一位MIT博士妈妈的科学启蒙观
+https://hackernoon.com/10-soft-skills-every-developer-needs-66f0cdcfd3f7
+
+1. 团队、团队、团队 -- 最重要的事情要强调三遍。
+
+一个优秀的现代软件工程师首先必须能很好地融入团队、善于和他人合作。现代的计算机产品开发不可能完全单打独斗，任何一个项目都涉及多方面人才的协调和配合。举例来说，开发运营一个新的手机APP，要参与的人员包括：
+
+服务器工程师 - 负责服务器的安装维护等；
+
+网络工程师 - 负责网络的设计配置等； 
+
+业务分析师 - 分析业务需求并转化成软件需求；
+
+系统架构师 - 设计系统架构； 
+
+质量保证工程师 - 负责测试等保证系统质量的工作；
+
+用户界面设计师 - 设计用户界面等； 
+
+项目管理人员 - 负责管理项目进展；
+
+软件工程师 - 负责软件开发
+
+......
+
+就是软件工程师本身，也分很多类别，负责服务器开发的工程师和手机上面运行的程序开发的工程师可能在完全不同的两个部门，他们可能对于对方的开发工具、语言等完全不知道。这就完全依靠良好的团队配合来按时按质量完成产品。
+
+要掌握良好的团队配合能力，主要要做到：
+
+- 学会倾听别人的需求、想法、问题。正确、合适地向别人发问以澄清问题和疑虑。向团队人员表达你关心并理解他们的想法。
+
+- 能清晰地向别人表达你的想法，让团队理解、接受你的想法和建议。
+
+- 树立一个可靠、可信任的形象，要准时、按质完成任务，积极配合他人。
+
+- 尊重他人、尊重他人的想法。这样才能获得团队的信任和尊重。
+
+- 学会和不同的人协商、调节冲突，寻求最大公约数，尽量保持积极向上的团队氛围。
+
+一个优秀的团队成员会有更积极的工作和学习心态，做事自然也会事半功倍
