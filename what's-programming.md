@@ -53,4 +53,4 @@ repetition: Perform some action repeatedly, usually with some variation.
 
 Believe it or not, that’s pretty much all there is to it. Every program you’ve ever used, no matter how complicated, is made up of instructions that look pretty much like these. So you can think of programming as the process of breaking a large, complex task into smaller and smaller subtasks until the subtasks are simple enough to be performed with one of these basic instructions.
 
-大家可能不太相信，但编程的核心内容就这么多。你用过的所有程序，无论多么复杂，都是由一些这样的指令组成的。因此大家可以把编程的过程看成是一个把庞大复杂任务分解成细小任务的过程，这个分解过程一直进行到每个小任务都适合使用上述的基本指令来解决为止。
+大家可能不太相信，但编程的核心内容就这么多。你用过的所有程序，无论多么复杂，都是由这样的指令组成的。因此大家可以把编程的过程看成是一个把庞大复杂任务分解成细小任务的过程，这个分解过程一直进行到每个小任务都适合使用上述的基本指令来解决为止。
