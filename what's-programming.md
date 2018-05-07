@@ -22,23 +22,35 @@ The single most important skill for a computer scientist is problem solving. Pro
 
 On one level, you will be learning to program, a useful skill by itself. On another level, you will use programming as a means to an end. As we go along, that end will become clearer.
 
-在一个层面，你会通过编程本身来学习编程这一重要的技巧。在另外一些层面上，大家也将把编程作为实现一种目的的途径。这一目的会随着我们逐渐学习而越发清楚。
+“编程之路”有两个层面的意思：一个层面，你会在学习过程中掌握编程这一有用的技能。另一层面，你会学会如何用编程来到达目标。这个（些）目标会随着学习的深入而逐渐清晰。（如：用Python实现人工智能需求）
 
-1.1 What is a program? 程序是什么？
+1.1 What is a program? 
+
+程序是什么？
 
 A program is a sequence of instructions that specifies how to perform a computation. The computation might be something mathematical, such as solving a system of equations or finding the roots of a polynomial, but it can also be a symbolic computation, such as searching and replacing text in a document or something graphical, like processing an image or playing a video.
-程序是一个指令的序列，来告诉机器如何进行一组运算。这种运算也许是数学上的，比如求解一组等式或者求多项式的根；当然也可以是符号运算，比如在文档中搜索和替换文字，或者一些图形化过程，比如处理图像或者播放一段视频。
+
+程序是一系列让计算机进行运算的指令序列。这种运算可以是数学上的，如求解一组等式或求多项式的根；也可以是符号运算，比如在文档中搜索和替换文字，或是一些图形化操作，比如处理图像或者播放一段视频。
+
 The details look different in different languages, but a few basic instructions appear in just about every language:
 input: Get data from the keyboard, a file, the network, or some other device.
 output: Display data on the screen, save it in a file, send it over the network, etc.
 math: Perform basic mathematical operations like addition and multiplication.
 conditional execution: Check for certain conditions and run the appropriate code.
 repetition: Perform some action repeatedly, usually with some variation.
-不同编程语言的具体细节看着很不一样，但几乎所有编程语言都会有一些基础指令：
-输入系统：从键盘、文件、网络或者其他设备上获得数据。
-输出系统：将数据在屏幕中显示，或者存到文件中、通过网络发送等等。
-数学运算：进行基本的数学操作，比如加法或者乘法。
-条件判断：检查特定条件是否满足来运行相应的代码。
-重复判断：重复进行一些操作，通常会有些变化。
+
+不同编程语言的具体细节看起来很不一样，但几乎所有编程语言都会有一些基础指令：
+
+- 输入：从键盘、文件、网络或者其他设备上获得数据
+
+- 输出：将数据显示在屏幕中，或者存到文件、通过网络发送等等
+
+- 数学运算：进行基本的数学运算，如加法或者乘法
+
+- 条件执行：检查特定条件是否满足来运行相应的代码
+
+- 重复：重复进行一些操作，通常会有些变化
+
 Believe it or not, that’s pretty much all there is to it. Every program you’ve ever used, no matter how complicated, is made up of instructions that look pretty much like these. So you can think of programming as the process of breaking a large, complex task into smaller and smaller subtasks until the subtasks are simple enough to be performed with one of these basic instructions.
-大家可能不太相信，核心内容就这么多。你用过的所有程序，无论多么复杂，都是由一些这样的指令组合而成的。因此大家可以把编程的过程理解成一个把庞大复杂任务进行拆分来解决的过程，分解到适合使用上述的基本指令来解决为止。
+
+大家可能不太相信，但编程的核心内容就这么多。你用过的所有程序，无论多么复杂，都是由一些这样的指令组成的。因此大家可以把编程的过程看成是一个把庞大复杂任务分解成细小任务的过程，这个分解过程一直进行到每个小任务都适合使用上述的基本指令来解决为止。
